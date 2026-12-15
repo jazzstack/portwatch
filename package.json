@@ -1,0 +1,30 @@
+{
+  "name": "portwatch",
+  "version": "1.0.0",
+  "description": "A tidy ss wrapper for watching listening sockets and their processes on Linux.",
+  "type": "module",
+  "bin": {
+    "portwatch": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "start": "node bin/cli.js --help"
+  },
+  "keywords": [
+    "linux",
+    "networking",
+    "cli",
+    "ss",
+    "monitoring"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ]
+}
